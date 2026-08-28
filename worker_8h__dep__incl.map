@@ -1,0 +1,5 @@
+<map id="src/worker.h" name="src/worker.h">
+<area shape="rect" id="Node000001" title="Тела фоновых потоков: вывод блоков в консоль и в файлы." alt="" coords="41,5,141,31"/>
+<area shape="rect" id="Node000002" href="$worker__system_8hpp.html" title="Владелец фоновых потоков и очередей вывода на весь процесс." alt="" coords="5,79,177,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,44,94,79,89,79,89,44"/>
+</map>

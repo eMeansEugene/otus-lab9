@@ -1,0 +1,3 @@
+<map id="WorkerSystem" name="WorkerSystem">
+<area shape="rect" id="Node000001" title="Синглтон, поднимающий три фоновых потока (log, file1, file2) и владеющий их очередями." alt="" coords="5,5,113,111"/>
+</map>

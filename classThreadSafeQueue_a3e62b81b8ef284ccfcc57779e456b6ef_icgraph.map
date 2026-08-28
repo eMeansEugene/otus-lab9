@@ -1,0 +1,5 @@
+<map id="ThreadSafeQueue::Push" name="ThreadSafeQueue::Push">
+<area shape="rect" id="Node000001" title="Кладёт элемент в очередь и будит одного ожидающего потребителя." alt="" coords="303,5,480,31"/>
+<area shape="rect" id="Node000002" href="$classQueuePublisher.html#a444b86582ad10c8c0e1c96cb3807c9ce" title="Публикует готовый блок в обе очереди (лог и файл)." alt="" coords="5,5,255,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="289,21,255,21,255,15,289,15"/>
+</map>

@@ -1,0 +1,6 @@
+<map id="Accumulator::AddObserver" name="Accumulator::AddObserver">
+<area shape="rect" id="Node000001" title="Подписывает наблюдателя на события завершения блока." alt="" coords="172,29,368,55"/>
+<area shape="rect" id="Node000002" href="$async_8h.html#af03c27fece6ea59dfebe12c19b4bdf2b" title="Открывает сеанс обработки с заданным размером статического блока." alt="" coords="5,29,124,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="158,45,125,45,125,39,158,39"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="101,20,91,11,65,8,43,10,31,15,29,20,35,28,31,31,24,21,27,11,41,5,65,3,93,6,105,15"/>
+</map>

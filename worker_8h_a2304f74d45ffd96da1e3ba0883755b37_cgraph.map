@@ -1,0 +1,5 @@
+<map id="log_loop" name="log_loop">
+<area shape="rect" id="Node000001" title="Цикл потока&#45;логгера: извлекает блоки из очереди и печатает в stdout." alt="" coords="5,5,83,31"/>
+<area shape="rect" id="Node000002" href="$classThreadSafeQueue.html#a8b5b2c49f9efb1d82500e9b445bf26c6" title="Извлекает элемент, блокируясь до его появления." alt="" coords="131,5,301,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,15,117,15,117,21,83,21"/>
+</map>

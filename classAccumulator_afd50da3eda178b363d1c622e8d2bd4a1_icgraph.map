@@ -1,0 +1,9 @@
+<map id="Accumulator::ProcessCommand" name="Accumulator::ProcessCommand">
+<area shape="rect" id="Node000001" title="Обрабатывает одну входную команду." alt="" coords="192,67,421,92"/>
+<area shape="rect" id="Node000002" href="$async_8h.html#ae77f90ce66349f185dc0681e86c669c0" title="Завершает сеанс и разрушает контекст." alt="" coords="5,29,144,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,67,144,56,145,50,214,62"/>
+<area shape="rect" id="Node000003" href="$async_8h.html#a4f258d995abac2bfaff93c06a1b61f45" title="Передаёт в сеанс порцию сырых байтов." alt="" coords="17,103,133,128"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="212,97,133,109,132,104,211,91"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="116,20,105,11,75,8,50,10,37,15,34,20,41,27,37,31,29,21,33,11,49,5,75,3,107,7,120,16"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="116,94,105,85,75,81,50,83,37,88,34,94,41,101,37,104,29,94,33,84,49,78,75,76,107,80,120,89"/>
+</map>

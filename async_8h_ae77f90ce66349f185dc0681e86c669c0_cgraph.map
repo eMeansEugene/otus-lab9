@@ -1,0 +1,8 @@
+<map id="async::disconnect" name="async::disconnect">
+<area shape="rect" id="Node000001" title="Завершает сеанс и разрушает контекст." alt="" coords="5,31,144,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="37,32,29,22,33,12,49,6,75,4,107,8,120,17,116,22,105,13,75,9,50,11,37,16,34,22,41,29"/>
+<area shape="rect" id="Node000002" href="$classAccumulator.html#a73fb176b9d644735076730f8019bba5d" title="Сигнализирует о завершении входного потока данных." alt="" coords="217,5,396,31"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="144,33,203,27,204,32,144,38"/>
+<area shape="rect" id="Node000003" href="$classAccumulator.html#afd50da3eda178b363d1c622e8d2bd4a1" title="Обрабатывает одну входную команду." alt="" coords="192,55,421,80"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="144,48,179,51,178,57,144,53"/>
+</map>

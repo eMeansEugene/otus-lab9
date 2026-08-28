@@ -1,0 +1,6 @@
+<map id="async::receive" name="async::receive">
+<area shape="rect" id="Node000001" title="Передаёт в сеанс порцию сырых байтов." alt="" coords="5,29,121,55"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="28,31,20,21,24,11,39,5,63,3,94,6,106,15,103,20,92,11,63,8,40,10,28,15,25,20,32,28"/>
+<area shape="rect" id="Node000002" href="$classAccumulator.html#afd50da3eda178b363d1c622e8d2bd4a1" title="Обрабатывает одну входную команду." alt="" coords="169,29,399,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,39,156,39,156,45,121,45"/>
+</map>

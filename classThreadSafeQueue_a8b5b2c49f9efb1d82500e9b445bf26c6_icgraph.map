@@ -1,0 +1,7 @@
+<map id="ThreadSafeQueue::Pop" name="ThreadSafeQueue::Pop">
+<area shape="rect" id="Node000001" title="Извлекает элемент, блокируясь до его появления." alt="" coords="131,31,301,56"/>
+<area shape="rect" id="Node000002" href="$worker_8cpp.html#a116f3c481e463b25fe6fa8e11e57343f" title="Цикл файлового потока: извлекает блоки и записывает каждый в отдельный файл." alt="" coords="5,5,83,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,31,82,26,83,21,118,26"/>
+<area shape="rect" id="Node000003" href="$worker_8cpp.html#a2304f74d45ffd96da1e3ba0883755b37" title="Цикл потока&#45;логгера: извлекает блоки из очереди и печатает в stdout." alt="" coords="5,55,83,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="118,60,83,65,82,59,117,55"/>
+</map>

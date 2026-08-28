@@ -1,0 +1,23 @@
+<map id="src/worker_system.hpp" name="src/worker_system.hpp">
+<area shape="rect" id="Node000001" title="Владелец фоновых потоков и очередей вывода на весь процесс." alt="" coords="177,5,349,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="125,79,189,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="248,33,187,73,184,69,245,28"/>
+<area shape="rect" id="Node000003" href="$thread__safe__queue_8hpp.html" title="Потокобезопасная очередь производитель&#45;потребитель с сигналом завершения." alt="" coords="139,152,313,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="263,32,235,139,230,138,258,30"/>
+<area shape="rect" id="Node000007" href="$worker_8h.html" title="Тела фоновых потоков: вывод блоков в консоль и в файлы." alt="" coords="263,79,341,104"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="272,30,292,65,287,68,267,32"/>
+<area shape="rect" id="Node000008" href="$block_8h.html" title="Готовый блок команд — единица передачи между потоком&#45;производителем (Accumulator через QueuePublisher..." alt="" coords="343,152,413,177"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="291,28,324,48,355,77,370,107,378,138,373,139,365,109,351,80,321,52,288,33"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,225,148,251"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="203,180,115,222,112,217,201,175"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="173,225,237,251"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="225,178,215,213,209,211,220,177"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="261,225,324,251"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="239,176,274,213,271,217,235,179"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="292,106,250,144,247,141,288,102"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="316,102,357,141,354,144,312,106"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="349,225,407,251"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="381,178,381,212,375,212,375,178"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="432,225,495,251"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="393,175,441,214,437,219,390,179"/>
+</map>
